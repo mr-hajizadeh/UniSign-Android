@@ -177,7 +177,7 @@ UniSign Android communicates with a Django REST API.
 
 **Backend Repository:**
 
-[UniSign-Backend](https://github.com/USERNAME/UniSign-Backend)
+[UniSign-Backend](https://github.com/mr-hajizadeh/UniSign-Backend)
 
 Backend technologies:
 
