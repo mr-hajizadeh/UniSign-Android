@@ -17,26 +17,13 @@ The application is developed using Kotlin and modern Android development tools, 
 
 ## 📱 Screenshots
 
-Screenshots of the application will be available in the following directory:
+<div align="center">
 
-```text
-screenshots/
-├── login.png
-├── home.png
-├── course_detail.png
-├── signature.png
-└── statistics.png
-```
+| Login | Home | Course Details | Digital Signature |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/login.png" width="220" alt="Login Screen"/> | <img src="screenshots/home.png" width="220" alt="Home Screen"/> | <img src="screenshots/course_detail.png" width="220" alt="Course Details Screen"/> | <img src="screenshots/signature.png" width="220" alt="Digital Signature Screen"/> |
 
-<!-- Add actual screenshots here after uploading them to the screenshots directory. -->
-
-| Login | Home |
-|---|---|
-| ![Login](screenshots/login.png) | ![Home](screenshots/home.png) |
-
-| Course Details | Digital Signature |
-|---|---|
-| ![Course Details](screenshots/course_detail.png) | ![Signature](screenshots/signature.png) |
+</div>
 
 ## 🛠️ Tech Stack
 
