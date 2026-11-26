@@ -19,8 +19,8 @@ The application is developed using Kotlin and modern Android development tools, 
 
 <div align="center">
 
-| Login | Home | Course Details | Digital Signature |
-| :---: | :---: | :---: | :---: |
+|                               Login                               |                              Home                               |                                   Course Details                                   |                                 Digital Signature                                 |
+|:-----------------------------------------------------------------:|:---------------------------------------------------------------:|:----------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------:|
 | <img src="screenshots/login.png" width="220" alt="Login Screen"/> | <img src="screenshots/home.png" width="220" alt="Home Screen"/> | <img src="screenshots/course_detail.png" width="220" alt="Course Details Screen"/> | <img src="screenshots/signature.png" width="220" alt="Digital Signature Screen"/> |
 
 </div>
@@ -31,21 +31,21 @@ This project follows the **MVVM architecture** and **Unidirectional Data Flow (U
 
 ### Core Technologies
 
-| Category | Technology |
-|---|---|
-| Programming Language | Kotlin 2.2.10 |
-| UI Framework | Jetpack Compose |
-| Design System | Material 3 |
-| Architecture | MVVM |
-| Dependency Injection | Dagger Hilt 2.56.2 |
-| Networking | Retrofit 2 + OkHttp + Gson |
-| Authentication | JWT |
-| Pagination | Jetpack Paging 3 |
-| Local Storage | Jetpack DataStore Preferences |
-| Image Loading | Coil 3 |
-| Asynchronous Programming | Kotlin Coroutines + Flow |
-| State Management | StateFlow / SharedFlow |
-| Custom Drawing | Compose Canvas |
+| Category                 | Technology                    |
+|--------------------------|-------------------------------|
+| Programming Language     | Kotlin 2.2.10                 |
+| UI Framework             | Jetpack Compose               |
+| Design System            | Material 3                    |
+| Architecture             | MVVM                          |
+| Dependency Injection     | Dagger Hilt 2.56.2            |
+| Networking               | Retrofit 2 + OkHttp + Gson    |
+| Authentication           | JWT                           |
+| Pagination               | Jetpack Paging 3              |
+| Local Storage            | Jetpack DataStore Preferences |
+| Image Loading            | Coil 3                        |
+| Asynchronous Programming | Kotlin Coroutines + Flow      |
+| State Management         | StateFlow / SharedFlow        |
+| Custom Drawing           | Compose Canvas                |
 
 ### Architecture Overview
 
@@ -138,11 +138,11 @@ buildTypes {
 
 Choose the appropriate address for your environment:
 
-| Environment | Base URL |
-|---|---|
-| Android Emulator | `http://10.0.2.2:8000/` |
+| Environment             | Base URL                  |
+|-------------------------|---------------------------|
+| Android Emulator        | `http://10.0.2.2:8000/`   |
 | Physical Android Device | `http://YOUR_PC_IP:8000/` |
-| Production Server | Your deployed API URL |
+| Production Server       | Your deployed API URL     |
 
 **Important:**
 - `10.0.2.2` refers to the host computer from the Android Emulator.
