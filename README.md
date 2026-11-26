@@ -1,85 +1,215 @@
-# ✍️ UniSign - University Attendance & Digital Signature Management App
+# ✍️ UniSign – University Attendance & Digital Signature App
 
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-purple.svg?style=flat&logo=kotlin)](https://kotlinlang.org)
-[![Android Gradle Plugin](https://img.shields.io/badge/AGP-9.5.3-blue.svg?style=flat&logo=android)](https://developer.android.com/studio/releases/gradle-plugin)
-[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4.svg?style=flat&logo=android)](https://developer.android.com/jetpack/compose)
-[![Dagger Hilt](https://img.shields.io/badge/Dagger%20Hilt-2.56.2-green.svg?style=flat&logo=dagger)](https://dagger.dev/hilt/)
-[![Paging 3](https://img.shields.io/badge/Paging3-3.3.6-blue.svg?style=flat)](https://developer.android.com/topic/libraries/architecture/paging/v3-overview)
-[![API](https://img.shields.io/badge/API-24%2B%20(Android%207.0%2B)-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=24)
+**UniSign** is a modern Android application designed to manage university attendance, exam sessions, student information, and digital signatures.
 
-> **UniSign** یک اپلیکیشن مدرن اندروید برای مدیریت حضور و غیاب و اخذ امضای دیجیتال دانشجویان در جلسات امتحانات دانشگاه است که با استفاده از جدیدترین ابزارها و استاندارهای توسعه اندروید (Jetpack Compose, Hilt, Paging 3, DataStore) توسعه یافته است.
+The application is developed using Kotlin and modern Android development tools, with Jetpack Compose for UI, MVVM architecture, and a Django REST API as its backend.
 
----
+## 🌟 Key Features
 
-## 🌟 ویژگی‌های کلیدی (Key Features)
+- **🔐 Authentication & Session Management:** JWT-based authentication with OkHttp interceptors and token management using Jetpack DataStore Preferences and in-memory caching.
+- **✍️ Custom Digital Signature Canvas:** A custom signature drawing component built with Jetpack Compose Canvas, using smooth Bezier curves (`quadTo`) and PNG image export.
+- **📄 Efficient Data Pagination:** Jetpack Paging 3 with custom `PagingSource` implementations for loading courses and students from the server.
+- **📅 Persian Calendar & Date Filtering:** Filter exam sessions using the Persian calendar and Persian Date Picker.
+- **🔍 Real-Time Search:** Optimized course searching with Flow debounce and Persian/Arabic character normalization.
+- **📊 Exam Analytics:** Display exam statistics, including total students, attendance, and collected signatures.
+- **🌐 Native RTL Support:** Persian language support and right-to-left layouts using Compose layout direction and `CompositionLocalProvider`.
+- **🎨 Modern UI:** Material 3 components, custom themes, and Compose animations.
 
-- **🔐 احراز هویت و مدیریت نشست (Authentication & Session)**: سیستم ورود با توکن JWT به همراه اینترسپتور شبکه OkHttp و کش سریع توکن در حافظه با `DataStore Preferences` و کلیدواژه `@Volatile`.
-- **✍️ بوم امضای دیجیتال اختصاصی (Digital Signature Canvas)**: کامپوننت رسم امضا با استفاده از Compose `Canvas` و منحنی‌های نرم Bezier (`quadTo`) با قابلیت خروجی‌گرفتن تصویر PNG در حافظه جانبی.
-- **📄 صفحه‌بندی هوشمند دروس و دانشجویان (Paging 3)**: پیاده‌سازی کامل **Jetpack Paging 3** با `PagingSource` سفارشی برای بارگذاری بهینه لیست دروس و دانشجویان از سرور.
-- **📅 تقویم شمسی و فیلتر تاریخ (Persian Date Filter)**: فیلتر کامل جلسات امتحانی بر اساس تاریخ شمسی با استفاده از Persian Date Picker.
-- **🔍 جستجوی زنده (Debounced Real-Time Search)**: جستجوی بهینه دروس با کنترل سرعت درخواست‌ها (Debounce) و تبدیل خودکار کاراکترها به عربی/فارسی.
-- **📊 آمار و گزارش‌گیری جلسه امتحان (Exam Analytics)**: نمایش خلاصه‌ای از آمار کلی آمار دانشجویان، حاضرین، و امضاهای اخذ شده.
-- **🌐 پشتیبانی کامل از راست‌به‌چپ (Native RTL)**: طراحی بومی برای محیط فارسی با `CompositionLocalProvider`.
+## 📱 Screenshots
 
----
+Screenshots of the application will be available in the following directory:
 
-## 🛠️ تک‌استک و معماری (Tech Stack & Architecture)
-
-این پروژه از معماری **MVVM** و اصول **Unidirectional Data Flow (UDF)** پیروی می‌کند:
-
-```
-[ UI (Jetpack Compose) ] ◄--- StateFlow (UiState) --- [ ViewModel ] ◄--- Repository ◄--- [ Retrofit / DataStore ]
+```text
+screenshots/
+├── login.png
+├── home.png
+├── course_detail.png
+├── signature.png
+└── statistics.png
 ```
 
-| لایه / بخش | تکنولوژی / کتابخانه |
-| :--- | :--- |
-| **زبان توسعه** | Kotlin 2.2.10 |
-| **رابط کاربری (UI)** | Jetpack Compose (Material 3, Animations, Canvas) |
-| **تزریق وابستگی (DI)** | Dagger Hilt 2.56.2 |
-| **ارتباطات شبکه** | Retrofit 2 + OkHttp 3 + Gson |
-| **صفحه‌بندی (Paging)** | Jetpack Paging 3 (`PagingSource`, `collectAsLazyPagingItems`) |
-| **ذخیره‌سازی داده** | Jetpack DataStore Preferences |
-| **بارگذاری تصویر** | Coil 3 |
-| **هم‌زمانی و کوروتین** | Kotlin Coroutines + Flow (`StateFlow`, `SharedFlow`) |
+<!-- Add actual screenshots here after uploading them to the screenshots directory. -->
 
----
+| Login | Home |
+|---|---|
+| ![Login](screenshots/login.png) | ![Home](screenshots/home.png) |
 
-## 📂 ساختار پروژه (Project Structure)
+| Course Details | Digital Signature |
+|---|---|
+| ![Course Details](screenshots/course_detail.png) | ![Signature](screenshots/signature.png) |
+
+## 🛠️ Tech Stack
+
+This project follows the **MVVM architecture** and **Unidirectional Data Flow (UDF)** principles.
+
+### Core Technologies
+
+| Category | Technology |
+|---|---|
+| Programming Language | Kotlin 2.2.10 |
+| UI Framework | Jetpack Compose |
+| Design System | Material 3 |
+| Architecture | MVVM |
+| Dependency Injection | Dagger Hilt 2.56.2 |
+| Networking | Retrofit 2 + OkHttp + Gson |
+| Authentication | JWT |
+| Pagination | Jetpack Paging 3 |
+| Local Storage | Jetpack DataStore Preferences |
+| Image Loading | Coil 3 |
+| Asynchronous Programming | Kotlin Coroutines + Flow |
+| State Management | StateFlow / SharedFlow |
+| Custom Drawing | Compose Canvas |
+
+### Architecture Overview
+
+```text
+┌──────────────────────────────┐
+│      UI Layer                │
+│      Jetpack Compose         │
+└──────────────┬───────────────┘
+               │
+               │ UiState / Events
+               ▼
+┌──────────────────────────────┐
+│      ViewModel               │
+│      StateFlow / Coroutines  │
+└──────────────┬───────────────┘
+               │
+               ▼
+┌──────────────────────────────┐
+│      Repository              │
+└──────────────┬───────────────┘
+               │
+          ┌────┴─────┐
+          ▼          ▼
+     Retrofit    DataStore
+          │
+          ▼
+     Django REST API
+```
+
+## 📂 Project Structure
 
 ```text
 com.mrh.unisign.app/
-├── domain/            # Data Transfer Objects (DTOs) & API Request/Response Models
-├── model/             # Core Domain Models (Course, Student, User, Overall)
-├── network/           # ApiService, AuthInterceptor & Network Result Wrappers
-├── home/              # HomeScreen, HomeViewModel, HomeRepository & CoursePagingSource
-├── courseDetail/      # CourseDetailScreen, DetailViewModel, DetailRepository & StudentPagingSource
-├── login/             # LoginScreen, LoginViewModel & LoginRepository
+│
+├── domain/             # API request/response models and DTOs
+├── model/              # Core application models
+├── network/            # ApiService, AuthInterceptor and network utilities
+├── home/               # HomeScreen, HomeViewModel and HomeRepository
+├── courseDetail/       # Course details and student pagination
+├── login/              # LoginScreen, LoginViewModel and LoginRepository
+│
 ├── ui/
-│   ├── component/     # Reusable Composables (AppTopBar, AppTextFields, LogoutBottomSheet)
-│   ├── theme/         # Material 3 Theme, Typography & Color definitions
-│   └── utils/         # UI Utilities & Persian text converters
-├── SignaturePad.kt    # Custom Canvas Signature Drawing Composable
-├── AppPreferences.kt  # DataStore Storage & In-Memory Token Caching
-└── AppModule.kt       # Dagger Hilt Modules
+│   ├── component/      # Reusable Compose components
+│   ├── theme/          # Material 3 theme, colors and typography
+│   └── utils/          # UI utilities and Persian text converters
+│
+├── SignaturePad.kt     # Custom digital signature component
+├── AppPreferences.kt   # DataStore and token caching
+└── AppModule.kt        # Hilt dependency injection modules
 ```
 
----
+## 🚀 Getting Started
 
-## 🚀 راهنمای نصب و اجرای پروژه (Getting Started)
+### Prerequisites
 
-1. **کلون کردن پروژه**:
-   ```bash
-   git clone https://github.com/your-username/UniSign.git
-   ```
-2. **باز کردن در Android Studio**:
-   - پیشنهاد می‌شود از Android Studio Ladybug یا جدیدتر به همراه **Java 17/21** استفاده کنید.
+Before running the project, make sure you have:
 
-3. **تنظیم آدرس سرور (BASE_URL)**:
-   - آدرس سرور در فایل `app/build.gradle.kts` به صورت BuildConfig تنظیم شده است. برای تغییر آدرس لوکال یا سرور تست می‌توانید مقدار زیر را ویرایش کنید:
-   ```kotlin
-   buildTypes {
-       debug {
-           buildConfigField("String", "BASE_URL", "\"http://10.0.2.2:8000/\"")
-       }
-   }
-   ```
+- Android Studio (a version compatible with the project's Gradle configuration)
+- JDK version compatible with the Gradle build
+- Android SDK
+- An active UniSign Backend instance
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/USERNAME/UniSign-Android.git
+```
+
+### 2. Open the Project
+
+Open the cloned directory using Android Studio and wait for Gradle synchronization to complete.
+
+### 3. Configure the Backend URL
+
+The API base URL is configured through `BuildConfig`.
+
+For example, in `app/build.gradle.kts`:
+
+```kotlin
+buildTypes {
+    debug {
+        buildConfigField(
+            "String",
+            "BASE_URL",
+            "\"http://10.0.2.2:8000/\""
+        )
+    }
+}
+```
+
+Choose the appropriate address for your environment:
+
+| Environment | Base URL |
+|---|---|
+| Android Emulator | `http://10.0.2.2:8000/` |
+| Physical Android Device | `http://YOUR_PC_IP:8000/` |
+| Production Server | Your deployed API URL |
+
+**Important:**
+- `10.0.2.2` refers to the host computer from the Android Emulator.
+- For a physical device, use your computer's local network IP address.
+- Make sure the Django server is accessible from the device.
+- Use HTTPS for production environments.
+
+### 4. Run the Application
+
+After configuring the backend URL:
+
+1. Sync the Gradle project.
+2. Start the backend server.
+3. Run the Android application on an emulator or physical device.
+
+## 🔗 Backend Integration
+
+UniSign Android communicates with a Django REST API.
+
+**Backend Repository:**
+
+[UniSign-Backend](https://github.com/USERNAME/UniSign-Backend)
+
+Backend technologies:
+
+- Python
+- Django 5.2
+- Django REST API
+- MySQL
+- JWT Authentication
+
+The backend handles authentication, course information, student records, exam statistics, and digital signature operations.
+
+## 🔒 Security Notes
+
+- Do not commit API credentials, passwords, private keys, or sensitive configuration files.
+- Avoid storing production secrets directly in source code.
+- Do not upload real student information, signatures, or personal data to a public repository.
+- Use HTTPS when communicating with production servers.
+
+## 📌 Project Status
+
+UniSign is an academic project developed to manage university exam attendance and digital signatures.
+
+Features and implementation details may evolve over time.
+
+## 👨‍💻 Developer
+
+**Mohammad Reza Hajizadeh**
+
+Android Developer | Kotlin | Jetpack Compose
+
+- GitHub: [@USERNAME](https://github.com/USERNAME)
+
+## 📄 License
+
+No license has been specified yet. Please contact the repository owner for permission before reusing or distributing this project.
