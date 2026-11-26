@@ -201,15 +201,3 @@ The backend handles authentication, course information, student records, exam st
 UniSign is an academic project developed to manage university exam attendance and digital signatures.
 
 Features and implementation details may evolve over time.
-
-## 👨‍💻 Developer
-
-**Mohammad Reza Hajizadeh**
-
-Android Developer | Kotlin | Jetpack Compose
-
-- GitHub: [@USERNAME](https://github.com/USERNAME)
-
-## 📄 License
-
-No license has been specified yet. Please contact the repository owner for permission before reusing or distributing this project.
