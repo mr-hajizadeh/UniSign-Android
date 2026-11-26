@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">UniSign</string>
+    <string name="cleaning">پاک کردن</string>
+    <string name="save">ذخیره</string>
+    <string name="home">حضور غیاب</string>
+    <string name="course">دروس</string>
+    <string name="course_registration">انتخاب واحد دانشجویان</string>
+    <string name="logout">خروج از حساب کاربری</string>
+    <string name="course_count">تعداد دروس: %1$d</string>
+    <string name="course_list">لیست دروس</string>
+    <string name="total_students">تعداد دانشجو: %1$d</string>
+    <string name="absences">تعداد غایبین: %1$d دانشجو</string>
+    <string name="more_info">اطلاعات بیشتر</string>
+    <string name="professor">استاد: %1$s</string>
+    <string name="group_info">کدگروه درسی: %1$s</string>
+    <string name="exam_time">زمان و تاریخ آزمون: %1$s</string>
+    <string name="download_pdf">دانلود pdf</string>
+    <string name="progress_download">در حال دانلود</string>
+    <string name="student_number">شماره دانشجویی: %1$s</string>
+    <string name="national_id">کد ملی: %1$s</string>
+    <string name="submit">ذخیره</string>
+    <string name="close">بستن</string>
+    <string name="search_hint">نام درس، کد گروه درسی و…</string>
+    <string name="search">جستجو</string>
+    <string name="all">همه</string>
+    <string name="welcome_back">خوش آمدید!</string>
+    <string name="login">ورود</string>
+    <string name="username">نام کاربری</string>
+    <string name="password">رمزعبور</string>
+    <string name="server_error">خطایی رخ داده است</string>
+    <string name="logout_message">کاربر عزیز مطمئن هستید که می خواید خارج بشید؟</string>
+    <string name="exit">خروج</string>
+    <string name="_return">بازگشت</string>
+    <string name="error_loading_information">خطا در بارگذاری اطلاعات</string>
+    <string name="try_again">تلاش مجدد</string>
+    <string name="no_exam_scheduled_message">در این تاریخ، امتحانی برای هیچ درسی برنامه‌ریزی نشده است</string>
+    <string name="non_course_name">نام درس نا مشخص</string>
+    <string name="successful_save_signature">امضا با موفقیت ذخیره شد.</string>
+    <string name="not_found">موردی یافت نشد!</string>
+    <string name="uncertain">نامشخص</string>
+
+</resources>
